@@ -1,0 +1,9 @@
+{
+  "versionCode": 95,
+  "versionName": "3.0.6",
+  "apkUrl": "https://github.com/lonealan/xiaobai-jiasu-updates/releases/download/v3.0.6/xiaobai-jiasu-v3.0.6.apk",
+  "sha256": "9fa837a6e163e5996d7488f2d89644ea2187ee8f4b69f9a123bac02c6fa4157b",
+  "size": 43358677,
+  "notes": "空转治理一期（统计轮询降频同相位、真探健康退避）+ App 本体热更新通道开通",
+  "sig": "s2l8pay3fhBdbJywB6cfNafXaTlP5VNRBRItahh4rylqhNfMciRl5GShOh4JQatLXYUf6svszacho9+cFbhcBg=="
+}
