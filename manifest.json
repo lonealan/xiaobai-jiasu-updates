@@ -1,9 +1,9 @@
 {
-  "versionCode": 97,
-  "versionName": "3.0.8",
-  "apkUrl": "https://github.com/lonealan/xiaobai-jiasu-updates/releases/download/v3.0.8/xiaobai-jiasu-v3.0.8.apk",
-  "sha256": "07f05c3f715091ed1437bb5bc8a56af1cd5e3139e0f3969d57b17884fcb801dc",
-  "size": 43375061,
-  "notes": "热更新下载进度：App 内进度条+百分比，通知栏同步进度，完成/失败状态清楚",
-  "sig": "GmRCINPQyoSXhYR+9g3U70SdoCC7jpBYKOd2aAb7MwKd+b2iCkKsx06hHyei3oP628aEZLi/SYF7hZBayVR3CQ=="
+  "versionCode": 98,
+  "versionName": "3.0.9",
+  "apkUrl": "https://github.com/lonealan/xiaobai-jiasu-updates/releases/download/v3.0.9/xiaobai-jiasu-v3.0.9.apk",
+  "sha256": "2780e1a93e5dfb4464092ea29c78f9f53dcbe1e2b962915e521c969a37d78b8e",
+  "size": 43358677,
+  "notes": "死代码清理（83→79文件）+ 更新检查信息提示改玻璃弹窗",
+  "sig": "ua/oijXY+sdSUWUUNRC94UoifKxv1LOUdNWSFRPt0CLHfuig/q3TLFhae8xmussPGAuN4/iJOWSkxFZSyPaGAA=="
 }
