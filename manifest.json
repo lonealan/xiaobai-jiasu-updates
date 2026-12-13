@@ -1,9 +1,9 @@
 {
-  "versionCode": 95,
-  "versionName": "3.0.6",
-  "apkUrl": "https://github.com/lonealan/xiaobai-jiasu-updates/releases/download/v3.0.6/xiaobai-jiasu-v3.0.6.apk",
-  "sha256": "9fa837a6e163e5996d7488f2d89644ea2187ee8f4b69f9a123bac02c6fa4157b",
+  "versionCode": 96,
+  "versionName": "3.0.7",
+  "apkUrl": "https://github.com/lonealan/xiaobai-jiasu-updates/releases/download/v3.0.7/xiaobai-jiasu-v3.0.7.apk",
+  "sha256": "53cd81a6b73a34d89498d8a7b9bddf946c55b665834c17ddc232aa01e3405b8d",
   "size": 43358677,
-  "notes": "空转治理一期（统计轮询降频同相位、真探健康退避）+ App 本体热更新通道开通",
-  "sig": "s2l8pay3fhBdbJywB6cfNafXaTlP5VNRBRItahh4rylqhNfMciRl5GShOh4JQatLXYUf6svszacho9+cFbhcBg=="
+  "notes": "v3.0.7 架构收敛：82类子包分层，只动结构不改行为；动态模拟与统一自检通过。",
+  "sig": "e9lazZBE3H2W5wTu4FBWUuglmDBWYSXOwXudb8f8Qb/11IBOQgZz5lNhWeN1dmLtHUGTjjZPu3IFQmokeb4/BA=="
 }
