@@ -1,9 +1,9 @@
 {
-  "versionCode": 98,
-  "versionName": "3.0.9",
-  "apkUrl": "https://github.com/lonealan/xiaobai-jiasu-updates/releases/download/v3.0.9/xiaobai-jiasu-v3.0.9.apk",
-  "sha256": "2780e1a93e5dfb4464092ea29c78f9f53dcbe1e2b962915e521c969a37d78b8e",
+  "versionCode": 99,
+  "versionName": "3.0.10",
+  "apkUrl": "https://github.com/lonealan/xiaobai-jiasu-updates/releases/download/v3.0.10/xiaobai-jiasu-v3.0.10.apk",
+  "sha256": "95662c97ec4567fe9cc43be42850fe7fa876677121310ea4d92b86cfb8f39b93",
   "size": 43358677,
-  "notes": "死代码清理（83→79文件）+ 更新检查信息提示改玻璃弹窗",
-  "sig": "ua/oijXY+sdSUWUUNRC94UoifKxv1LOUdNWSFRPt0CLHfuig/q3TLFhae8xmussPGAuN4/iJOWSkxFZSyPaGAA=="
+  "notes": "功耗优化: mux并发8→4/xudp16→8 + DNS乐观缓存serveStale, 目标记账压0.2W下",
+  "sig": "Tnf2pqIUc8Fwfg5DoTUSt0pAKnSjPSNC4qrF13UMEwg33b6Ya1MCTAmGJISnagEKD0rvG3P82qU9EoZ37TeFCg=="
 }
